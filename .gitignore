@@ -1,0 +1,82 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# PyTorch / Model Checkpoints
+# =========================
+.torch-cache/
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+saved_models/
+
+# =========================
+# Large datasets
+# =========================
+data/
+datasets/
+crc_binary/
+mhist_binary/
+crc_val_he_7k_binary/
+*.h5
+*.npz
+
+# =========================
+# Generated outputs
+# =========================
+output/
+previews/
+outputs/
+results/
+logs/
+runs/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.csv
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Repo-local private drafts
+# =========================
+docs/SHORTCUT_AUDIT_RESEARCH_PAPER.md
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
