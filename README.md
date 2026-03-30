@@ -1,4 +1,6 @@
-# Shortcut Audit Toolkit
+# Shortcut Audit Toolkit SURCA 2026
+Award: https://www.youtube.com/live/b7zUINbHg14?si=S2vh_or8GvM80QNH&t=2296
+Website: https://surca.wsu.edu/
 
 Reproducible research pipeline for measuring shortcut-learning susceptibility in computational pathology by injecting a synthetic color-border cue and tracking how strongly models rely on it over training.
 
